@@ -1,0 +1,13 @@
+{
+  "name": "full-tv-dashboard",
+  "version": "1.0.0",
+  "description": "TV Dashboard with login, Jenkins status, Docker stats and monitoring",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "axios": "^1.7.9",
+    "express": "^4.21.2"
+  }
+}
